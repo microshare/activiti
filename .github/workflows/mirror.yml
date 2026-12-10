@@ -35,7 +35,7 @@ jobs:
       # We keep concurrency (single-flight) from that commit but restore pixta-style pushes, not --mirror.
       - name: Mirror branches and tags to Bitbucket
         env:
-          TARGET_REPO: git@bitbucket.org:${{ github.repository }}.git
+          TARGET_REPO: git@ssh.bitbucket.org:${{ github.repository }}.git
         run: |
           set -euo pipefail
           git remote add bitbucket "$TARGET_REPO"
