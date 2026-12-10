@@ -21,7 +21,7 @@ jobs:
           mkdir -p ~/.ssh
           printf "%s\n" "$SSH_PRIVATE_KEY" > ~/.ssh/id_rsa
           chmod 600 ~/.ssh/id_rsa
-          ssh-keyscan bitbucket.org >> ~/.ssh/known_hosts
+          ssh-keyscan ssh.bitbucket.org >> ~/.ssh/known_hosts
 
       # Historically: pixta-dev/repository-mirroring-action@v1 ran (see mirror.sh):
       #   git push --tags --force --prune mirror "refs/remotes/origin/*:refs/heads/*"
